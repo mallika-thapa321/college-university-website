@@ -1,0 +1,25 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+nav {
+  background: #003366;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.container {
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  nav {
+    text-align: center;
+  }
+}

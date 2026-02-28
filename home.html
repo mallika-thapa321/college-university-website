@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container mt-5">
+    <h1>Welcome to EduCourse</h1>
+    <p>Manage courses easily.</p>
+    <a href="{{ url_for('register') }}" class="btn btn-primary">Register</a>
+    <a href="{{ url_for('login') }}" class="btn btn-success">Login</a>
+</div>
+{% endblock %}

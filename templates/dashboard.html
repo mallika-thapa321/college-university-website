@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3>Courses</h3>
+
+<form method="GET" action="/search">
+<input name="query" class="form-control mb-3"
+placeholder="Search course">
+</form>
+
+<a href="/add_course" class="btn btn-primary mb-3">
+Add Course
+</a>
+
+<table class="table table-bordered">
+
+<tr>
+<th>Title</th>
+<th>Description</th>
+<th>Action</th>
+</tr>
+
+{% for course in courses %}
+
+<tr>
+<td>{{ course.title }}</td>
+<td>{{ course.description }}</td>
+
+<td>
+
+<a href="/enroll/{{ course.id }}"
+class="btn btn-success btn-sm">
+Enroll
+</a>
+
+<a href="/edit_course/{{ course.id }}"
+class="btn btn-warning btn-sm">
+Edit
+</a>
+
+<a href="/delete_course/{{ course.id }}"
+class="btn btn-danger btn-sm">
+Delete
+</a>
+
+</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}
